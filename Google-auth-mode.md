@@ -1,6 +1,6 @@
-In the mode you can use all library functions
+# In the mode you can use all library functions
 
-Example:
+# Example:
 
 ```python
 from MeanderAPI import client, quests, genres
