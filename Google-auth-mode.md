@@ -1,5 +1,7 @@
 In the mode you can use all library functions
 
+Example:
+
 ```python
 from MeanderAPI import client, quests, genres
 
